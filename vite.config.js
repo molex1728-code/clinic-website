@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import base44 from "@base44/vite-plugin";
 import { cloudflare } from "@cloudflare/vite-plugin";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -28,11 +29,22 @@ const BROWSER_PREBUNDLE = [
 // the platform plugin: Base44's preview and published builds stay exactly as they are.
 const isNetlifyBuild = process.env.NETLIFY === "true";
 
+// Base44's error reporting imports Cloudflare's runtime module, which only exists in the Worker.
+// On Netlify that import resolves to the shim beside this config instead of failing the build.
+const NETLIFY_RESOLVE = isNetlifyBuild
+  ? {
+      alias: {
+        "cloudflare:workers": fileURLToPath(new URL("./src/lib/netlify-runtime-shim.js", import.meta.url)),
+      },
+    }
+  : undefined;
+
 export default defineConfig(async () => {
   const netlifyPlugin = isNetlifyBuild ? (await import("@netlify/vite-plugin-tanstack-start")).default : null;
 
   return {
     optimizeDeps: { include: [...PREBUNDLE, ...BROWSER_PREBUNDLE] },
+    resolve: NETLIFY_RESOLVE,
     environments: {
       ssr: {
         optimizeDeps: { include: PREBUNDLE },
