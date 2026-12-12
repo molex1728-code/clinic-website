@@ -1,0 +1,123 @@
+{
+  "name": "AppointmentRequest",
+  "type": "object",
+  "title": "Appointment Request",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full name"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "request_type": {
+      "type": "string",
+      "title": "Request type",
+      "enum": [
+        "patient",
+        "referral"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ],
+      "default": "patient"
+    },
+    "service": {
+      "type": "string",
+      "title": "Service",
+      "enum": [
+        "renal-care-dialysis",
+        "internal-medicine",
+        "laboratory",
+        "ultrasound",
+        "referral",
+        "other"
+      ],
+      "enumColors": [
+        "blue",
+        "teal",
+        "purple",
+        "green",
+        "yellow",
+        "gray"
+      ]
+    },
+    "doctor": {
+      "type": "string",
+      "title": "Preferred doctor"
+    },
+    "preferred_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Preferred date"
+    },
+    "preferred_time": {
+      "type": "string",
+      "title": "Preferred time"
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    },
+    "consent": {
+      "type": "boolean",
+      "title": "Consent given",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "contacted",
+        "scheduled",
+        "closed"
+      ],
+      "enumColors": [
+        "yellow",
+        "blue",
+        "green",
+        "gray"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "phone",
+    "service",
+    "preferred_date",
+    "consent"
+  ],
+  "rls": {
+    "create": {},
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

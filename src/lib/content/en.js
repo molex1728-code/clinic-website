@@ -1,0 +1,602 @@
+const en = {
+  meta: {
+    home: {
+      title: "Amba Dialysis Speciality Clinic | Dialysis & Internal Medicine in Addis Ababa",
+      description:
+        "Amba Dialysis Speciality Clinic in Addis Ababa provides renal care and dialysis, internal medicine, laboratory and ultrasound services. Open Monday to Saturday, 7:00 AM to 6:00 PM.",
+    },
+    about: {
+      title: "About Our Clinic | Amba Dialysis Speciality Clinic",
+      description:
+        "Founded in July 2024 by Dr. Ambachew Adebabay, Amba Dialysis Speciality Clinic provides dialysis and internal medicine services in Addis Ababa, Ethiopia.",
+    },
+    services: {
+      title: "Medical Services | Amba Dialysis Speciality Clinic",
+      description:
+        "Renal care and dialysis, internal medicine, laboratory and ultrasound services in Addis Ababa. X-ray services are part of our planned expansion.",
+    },
+    departments: {
+      title: "Departments | Amba Dialysis Speciality Clinic",
+      description:
+        "Explore the dialysis unit, internal medicine, laboratory and ultrasound departments at Amba Dialysis Speciality Clinic in Addis Ababa.",
+    },
+    doctors: {
+      title: "Our Doctors | Amba Dialysis Speciality Clinic",
+      description:
+        "Meet Dr. Amir Merwan, Consultant Specialist in Internal Medicine, and Dr. Amanuel Zerayacob, General Medical Practitioner and Dialysis Physician.",
+    },
+    vision: {
+      title: "Our Vision, Mission & Journey | Amba Dialysis Speciality Clinic",
+      description:
+        "Our mission, vision and values, and the journey of Amba Dialysis Speciality Clinic in Addis Ababa since July 2024.",
+    },
+    contact: {
+      title: "Contact & Appointments | Amba Dialysis Speciality Clinic",
+      description:
+        "Call 0911 244 505, message us on WhatsApp, or request an appointment online. Addis Ababa, Ethiopia. Open Monday to Saturday, 7:00 AM to 6:00 PM.",
+    },
+    privacy: { title: "Privacy Policy | Amba Dialysis Speciality Clinic", description: "How Amba Dialysis Speciality Clinic handles the information you share through this website." },
+    terms: { title: "Terms of Use | Amba Dialysis Speciality Clinic", description: "The terms that apply when you use the Amba Dialysis Speciality Clinic website." },
+    accessibility: { title: "Accessibility | Amba Dialysis Speciality Clinic", description: "How this website is built for accessibility, and how to reach us if something is hard to use." },
+    disclaimer: { title: "Medical Disclaimer | Amba Dialysis Speciality Clinic", description: "Information on this website is general information, not medical advice." },
+  },
+
+  nav: {
+    home: "Home",
+    about: "About Us",
+    services: "Services",
+    departments: "Departments",
+    doctors: "Our Doctors",
+    vision: "Our Vision",
+    contact: "Contact Us",
+    book: "Book Appointment",
+    menu: "Menu",
+    close: "Close",
+    search: "Search",
+    searchPlaceholder: "Search services, doctors, questions…",
+    searchHint: "Type to search services, doctors and common questions.",
+    noResults: "No results found. Try a service, a doctor, or a question.",
+    servicesMenu: "Our services",
+    departmentsMenu: "Departments",
+    skip: "Skip to content",
+  },
+
+  utility: {
+    call: "0911 244 505",
+    whatsapp: "WhatsApp",
+    hours: "Mon–Sat 7:00 AM – 6:00 PM",
+    search: "Search",
+    language: "Language",
+    emergency: "Emergencies: go to the nearest emergency department",
+  },
+
+  announcement: {
+    text: "Open Monday–Saturday, 7:00 AM–6:00 PM. Call or WhatsApp to book.",
+    dismiss: "Dismiss announcement",
+  },
+
+  hero: {
+    eyebrow: "Addis Ababa, Ethiopia",
+    title: "Quality Healthcare. Compassionate Care. A Healthier Future.",
+    text: "Dedicated to improving healthcare in Ethiopia through professional medical services, specialized renal care, and a commitment to the well-being of every patient.",
+    primary: "Explore Our Services",
+    secondary: "Book an Appointment",
+  },
+
+  quick: {
+    heading: "How can we help today?",
+    items: [
+      { key: "book", title: "Book an Appointment", text: "Request a visit with our care team.", to: "/contact" },
+      { key: "doctors", title: "Meet Our Doctors", text: "Find the right specialist for you.", to: "/doctors" },
+      { key: "refer", title: "Refer a Patient", text: "Doctors: refer patients for dialysis and renal care.", to: "/contact", service: "referral" },
+      { key: "call", title: "Call or WhatsApp", text: "Speak with our team now." },
+    ],
+  },
+
+  welcome: {
+    eyebrow: "Patient information",
+    heading: "Welcome to our clinic",
+    text: "Amba Dialysis Speciality Clinic opened its doors in July 2024 with one purpose: to make quality medical care easier to reach in Ethiopia. From the moment you arrive at our covered entrance, our team is here to welcome you, answer your questions, and guide you through your care with dignity and respect.",
+    secondary: "Our waiting area is covered and comfortable, so patients and families can rest before their visit. If you are coming for dialysis, our team will walk you through every step of your first session.",
+    caption: "Comfortable waiting area at our covered entrance",
+    cta: "Read about our clinic",
+  },
+
+  firstVisit: {
+    eyebrow: "Your first visit",
+    heading: "Anxious about starting dialysis? You are not alone.",
+    intro: "Starting dialysis is a big change, and feeling uncertain is normal. Here is what happens on the day, step by step, so there are fewer surprises.",
+    steps: [
+      {
+        title: "You arrive and meet our team",
+        text: "Come to our covered entrance. Our team greets you, checks your details and answers your questions before anything else.",
+      },
+      {
+        title: "We review your health with you",
+        text: "A doctor reviews your history and your current health with you, and explains what will happen during your treatment.",
+      },
+      {
+        title: "Your treatment begins, at your pace",
+        text: "You are settled into the dialysis unit. Our team stays close and monitors you throughout, and you can ask questions at any point.",
+      },
+      {
+        title: "We plan the next step together",
+        text: "After treatment we explain what to expect next and when to come back, so you leave knowing the plan.",
+      },
+    ],
+    note: "You are welcome to bring a family member or a friend with you. If you have questions before your visit, call us on 0911 244 505 or message us on WhatsApp.",
+    cta: "Ask us a question",
+  },
+
+  about: {
+    eyebrow: "About our clinic",
+    heading: "Founded in 2024 to widen access to renal care",
+    lead: "Amba Dialysis Speciality Clinic was founded by Dr. Ambachew Adebabay in July 2024 to provide dialysis services for patients in Ethiopia, responding to the growing need for renal healthcare.",
+    paragraphs: [
+      "Its purpose is to help people access quality medical care and contribute to improving healthcare in Ethiopia.",
+      "It aims to grow into a hospital-level medical center offering different specialties in Addis Ababa and throughout Ethiopia.",
+    ],
+    founderLabel: "Founder",
+    founderName: "Dr. Ambachew Adebabay",
+    foundedLabel: "Founded",
+    foundedValue: "July 2024",
+    locationLabel: "Location",
+    locationValue: "Addis Ababa, Ethiopia",
+    cta: "Meet our team",
+    secondaryCta: "Our vision",
+  },
+
+  aboutPage: {
+    eyebrow: "About Amba Dialysis Speciality Clinic",
+    title: "Specialist renal care, built around the person receiving it",
+    intro:
+      "We opened in Addis Ababa in July 2024 to widen access to dialysis and internal medicine care in Ethiopia. Since then we have been building our services step by step, with a clear plan for what comes next.",
+    heroNote: "Our team is available six days a week.",
+    visionLink: "Read our vision",
+    sections: [
+      {
+        eyebrow: "What we do",
+        heading: "Dialysis and internal medicine in one place",
+        body: [
+          "Our dialysis unit is the heart of the clinic. Patients are assessed and monitored by a dialysis physician, and treatment is delivered in a dedicated unit with ongoing medical support throughout their care.",
+          "Alongside dialysis, our internal medicine service provides adult consultations, diagnosis, treatment planning and follow-up, so your kidney care and your general medical care stay connected.",
+        ],
+        image: "dialysisWide",
+        imageAlt: "Dialysis stations along the ward at Amba Dialysis Speciality Clinic",
+        linkLabel: "Explore our services",
+        to: "/services",
+      },
+      {
+        eyebrow: "How we work",
+        heading: "Diagnostics and follow-up under the same roof",
+        body: [
+          "Laboratory testing and ultrasound examinations are part of the clinic, so results can inform your treatment plan during the same visit instead of sending you somewhere else.",
+          "Our team follows your history and your treatment plan, and every consultation is with a named doctor who knows your case.",
+        ],
+        image: "coveredEntrance",
+        imageAlt: "The covered entrance and waiting area at the clinic",
+        linkLabel: "Meet our doctors",
+        to: "/doctors",
+      },
+      {
+        eyebrow: "Where we are going",
+        heading: "A deliberate plan to grow into a medical center",
+        body: [
+          "Our vision is to become a leading hospital-level medical center in Ethiopia, offering comprehensive healthcare services and multiple medical specialties.",
+          "That growth is planned in stages: strengthen renal care, add X-ray imaging, expand dialysis capacity, recruit more specialists and open further departments.",
+        ],
+        image: "exterior",
+        imageAlt: "The exterior of Amba Dialysis Speciality Clinic in Addis Ababa",
+        linkLabel: "See our roadmap",
+        to: "/vision",
+      },
+    ],
+    moreTitle: "Looking for more information?",
+    moreIntro: "The people, the departments and the services behind the care.",
+    more: [
+      {
+        title: "Our medical team",
+        text: "Meet the doctors who will follow your history and your treatment plan.",
+        label: "View our doctors",
+        to: "/doctors",
+      },
+      {
+        title: "Departments",
+        text: "See where your care happens, from the dialysis unit to the laboratory.",
+        label: "Explore departments",
+        to: "/departments",
+      },
+    ],
+  },
+
+  company: {
+    text: "Amba Dialysis Speciality Clinic operates under AMNTE DDI BUSINESS PLC, a company registered in Addis Ababa, Ethiopia, and registered to engage in a wide range of business activities.",
+    featuredTitle: "Amba Dialysis Speciality Clinic",
+    featuredLine: "A business of AMNTE DDI BUSINESS PLC.",
+    featuredText: "Dialysis, internal medicine, laboratory and ultrasound services in Addis Ababa.",
+    activitiesTitle: "Business Activities",
+    activities: [
+      "Agriculture, Hunting, Forestry and Fishing",
+      "Manufacturing",
+      "Construction",
+      "Wholesale and Retail Trade, Repair, Hotels and Restaurants, Import and Export",
+      "Transport, Storage and Communication",
+      "Financial Intermediation, Insurance, Real Estate and Business Services",
+      "Community, Social and Personal Services",
+    ],
+  },
+
+  services: {
+    eyebrow: "Our medical services",
+    heading: "Care built around the patient",
+    intro: "Five services, one team. From dialysis and internal medicine to diagnostics, your care is coordinated in one place so nothing gets lost between visits.",
+    learnMore: "Learn more",
+    comingSoon: "Coming soon",
+    planned: "Planned expansion",
+    bookService: "Request this service",
+    items: [
+      {
+        slug: "renal-care-dialysis",
+        name: "Renal Care and Dialysis",
+        short: "Dialysis treatment and ongoing care for kidney disease.",
+        description: "The clinic was established to address the growing need for dialysis services in Ethiopia and improve access to renal healthcare.",
+        points: [
+          "Dialysis treatment in our dedicated unit",
+          "Assessment and monitoring by a dialysis physician",
+          "Ongoing medical support throughout your care",
+        ],
+        image: "dialysisWide",
+      },
+      {
+        slug: "internal-medicine",
+        name: "Internal Medicine",
+        short: "Consultations, assessments and follow-up care.",
+        description: "Medical consultations, patient assessments, diagnosis, treatment planning, and follow-up care.",
+        points: ["Adult medical consultations", "Diagnosis and treatment planning", "Follow-up and long-term monitoring"],
+        image: "consultation",
+        placeholder: true,
+      },
+      {
+        slug: "laboratory",
+        name: "Laboratory Services",
+        short: "Laboratory testing and diagnostic services.",
+        description: "Comprehensive laboratory testing and diagnostic services.",
+        points: ["Laboratory testing to support diagnosis", "Results that inform your treatment plan", "Coordinated with your clinic visit"],
+        image: "lab",
+        placeholder: true,
+      },
+      {
+        slug: "ultrasound",
+        name: "Ultrasound Services",
+        short: "Ultrasound examinations and diagnostic imaging.",
+        description: "Ultrasound examinations and diagnostic imaging services.",
+        points: ["Ultrasound examinations", "Diagnostic imaging support", "Reviewed with your clinician"],
+        image: "ultrasound",
+        placeholder: true,
+      },
+      {
+        slug: "xray",
+        name: "X-ray Services",
+        short: "Part of our planned expansion.",
+        description: "Part of our planned expansion.",
+        points: ["Planned as part of our expansion", "Part of the journey toward a hospital-level medical center"],
+        image: "xray",
+        badge: "comingSoon",
+        placeholder: true,
+      },
+    ],
+  },
+
+  departments: {
+    eyebrow: "Departments",
+    heading: "Where your care happens",
+    intro: "Our departments work together. The dialysis unit, internal medicine, laboratory and ultrasound services each support the other, so your diagnosis, treatment and follow-up stay connected.",
+    openUnit: "What happens here",
+  },
+
+  doctors: {
+    eyebrow: "Our medical professionals",
+    heading: "Meet the people who will care for you",
+    intro: "A small, focused medical team. Every consultation is with a named doctor who follows your history and your treatment plan.",
+    expertise: "Expertise",
+    aboutDoctor: "About",
+    bookWith: "Book with",
+    viewProfile: "View profile",
+    close: "Close",
+    items: [
+      {
+        id: "amir-merwan",
+        name: "Dr. Amir Merwan",
+        role: "Consultant Specialist in Internal Medicine",
+        initials: "AM",
+        expertise: [
+          "Diagnosis and management of adult medical conditions",
+          "Comprehensive medical consultations and patient assessments",
+          "Management of chronic diseases, including diabetes and hypertension",
+          "Diagnosis and treatment planning for cardiovascular conditions",
+          "Management of respiratory and gastrointestinal disorders",
+          "Evaluation of kidney-related medical conditions",
+          "Prevention, early detection, and management of complex internal diseases",
+          "Long-term patient monitoring and personalized treatment plans",
+        ],
+        bio: "Dr. Amir Merwan is a Consultant Specialist in Internal Medicine, providing comprehensive medical care focused on the diagnosis, treatment, and management of a wide range of adult health conditions. His area of practice includes chronic disease management, internal medical disorders, and comprehensive patient evaluation. He is dedicated to providing patient-centered healthcare through careful assessment, appropriate treatment planning, and continuous medical support.",
+      },
+      {
+        id: "amanuel-zerayacob",
+        name: "Dr. Amanuel Zerayacob",
+        role: "General Medical Practitioner and Dialysis Physician",
+        initials: "AZ",
+        expertise: [
+          "General medical consultations and patient assessments",
+          "Diagnosis and management of common medical conditions",
+          "Evaluation and monitoring of kidney-related diseases",
+          "Medical care for patients with chronic kidney disease",
+          "Dialysis patient assessment and monitoring",
+          "Ongoing medical support for patients receiving dialysis treatment",
+          "Monitoring patient health throughout dialysis care",
+          "Management of medical complications associated with kidney disease",
+          "Patient education on kidney health and disease prevention",
+          "Coordination of comprehensive renal healthcare",
+        ],
+        bio: "Dr. Amanuel Zerayacob is a General Medical Practitioner and Dialysis Physician with a focus on general medical care and renal healthcare. His clinical interests include the assessment and monitoring of patients with kidney-related conditions, supporting individuals receiving dialysis, and providing ongoing medical care for patients with chronic kidney disease. He is committed to delivering compassionate, professional, and patient-centered medical services.",
+      },
+    ],
+  },
+
+  why: {
+    eyebrow: "Why choose us",
+    heading: "Reasons patients and families trust us",
+    intro: "We are honest about what we offer today and clear about where we are going.",
+    items: [
+      { title: "A genuine commitment", text: "Founded with a genuine commitment to improving healthcare in Ethiopia." },
+      { title: "Focus on renal healthcare", text: "A strong focus on renal healthcare and dialysis." },
+      { title: "Internal medicine access", text: "Access to internal medicine services under the same roof." },
+      { title: "Diagnostics on site", text: "Laboratory and ultrasound diagnostic services." },
+      { title: "Professional attention", text: "Professional medical attention from a named care team." },
+      { title: "Dignity and respect", text: "A patient-centered approach that prioritizes dignity, respect, and compassionate care." },
+      { title: "A long-term plan", text: "A long-term commitment to expanding services and improving access to healthcare." },
+    ],
+  },
+
+  missionVision: {
+    eyebrow: "Mission, vision & values",
+    heading: "What we stand for",
+    mission: {
+      title: "Our mission",
+      text: "To provide high-quality medical care, particularly in renal healthcare, and improve the quality of life of patients through professional and compassionate medical services.",
+    },
+    vision: {
+      title: "Our vision",
+      text: "To become a leading hospital-level medical center in Ethiopia, providing comprehensive healthcare services and multiple medical specialties.",
+    },
+    values: {
+      title: "Our values",
+      items: ["Compassion", "Professionalism", "Integrity", "Quality", "Respect", "Patient-centered care", "Medical excellence"],
+    },
+  },
+
+  journey: {
+    eyebrow: "Our journey",
+    heading: "A young clinic with a long-term plan",
+    intro: "We opened in July 2024 and have been building our services step by step since then.",
+    items: [
+      { title: "July 2024 – Establishment of the clinic", text: "Amba Dialysis Speciality Clinic opened in Addis Ababa with a focus on dialysis care." },
+      { title: "Development of medical services", text: "Our medical services took shape around dialysis and internal medicine." },
+      { title: "Establishment of laboratory services", text: "Laboratory testing was added to support diagnosis and treatment planning." },
+      { title: "Introduction of ultrasound services", text: "Ultrasound examinations joined our diagnostic services." },
+      { title: "Continued development of renal healthcare", text: "Our renal care and dialysis services continue to develop." },
+    ],
+  },
+
+  roadmap: {
+    eyebrow: "Looking ahead",
+    heading: "Building the future of healthcare in Ethiopia",
+    intro: "Our plan is deliberate: strengthen renal care first, then grow into a hospital-level medical center serving Addis Ababa and, in time, the rest of Ethiopia.",
+    items: [
+      { title: "High-standard renal care", text: "Keep raising the standard of the dialysis care we provide today." },
+      { title: "Improving service quality", text: "Refine every part of the patient experience, from arrival to follow-up." },
+      { title: "Expanding dialysis services", text: "Grow our dialysis capacity so more patients can be treated." },
+      { title: "Introducing X-ray", text: "Add X-ray imaging to our diagnostic services." },
+      { title: "Recruiting more medical professionals", text: "Grow the medical team with specialists and clinical staff." },
+      { title: "More medical departments", text: "Open additional departments as the clinic grows." },
+      { title: "A hospital-level medical center", text: "Develop into a hospital-level medical center." },
+      { title: "Multiple specialties in Addis Ababa", text: "Offer several specialties in one place in Addis Ababa." },
+      { title: "Expansion throughout Ethiopia", text: "Eventually extend our services to patients across Ethiopia." },
+    ],
+  },
+
+  gallery: {
+    eyebrow: "Inside our clinic",
+    heading: "See where your care happens",
+    intro: "Real photographs of our building, our dialysis unit and the spaces you will use when you visit.",
+    open: "View image",
+    close: "Close",
+    prev: "Previous image",
+    next: "Next image",
+    captions: [
+      "Our dialysis unit",
+      "Dialysis stations along the ward",
+      "The unit toward the entrance",
+      "Treatment room lighting",
+      "Our covered entrance",
+    ],
+  },
+
+  contact: {
+    eyebrow: "Contact & appointments",
+    heading: "Come and see us in Addis Ababa",
+    intro: "Call, message us on WhatsApp, or send an appointment request. Our team is available Monday to Saturday, 7:00 AM to 6:00 PM.",
+    callTitle: "Call us",
+    whatsappTitle: "WhatsApp",
+    whatsappText: "Message our team",
+    emailTitle: "Email",
+    visitTitle: "Visit us",
+    hoursTitle: "Opening hours",
+    hoursIntro: "We are open six days a week.",
+    mapTitle: "Find us",
+    mapText: "Our clinic is in Addis Ababa. The photograph below shows the street approach and our gate, so you know exactly what to look for on the final stretch.",
+    directions: "Get directions",
+    mapLink: "Open in Google Maps",
+    streetCaption: "Street approach and clinic gate",
+    emergency: "For medical emergencies, please go to the nearest emergency department. This clinic does not provide emergency services.",
+    faqTitle: "Common questions",
+    faqIntro: "Quick answers about visiting the clinic.",
+    formTitle: "Request an appointment",
+    formIntro: "Send us a few details and our team will call you back to confirm a time.",
+  },
+
+  form: {
+    modePatient: "Patient request",
+    modeReferral: "Doctor referral",
+    name: "Full name",
+    namePlaceholder: "e.g. Selam Bekele",
+    phone: "Phone number",
+    phonePlaceholder: "09xx xxx xxx",
+    email: "Email (optional)",
+    emailPlaceholder: "you@example.com",
+    service: "Preferred service",
+    servicePlaceholder: "Choose a service",
+    doctor: "Preferred doctor (optional)",
+    doctorNone: "No preference",
+    date: "Preferred date",
+    time: "Preferred time",
+    timePlaceholder: "Choose a time",
+    message: "Short message (optional)",
+    messagePlaceholder: "Tell us anything that helps us prepare for your visit.",
+    consent: "I agree that the clinic may contact me about this request.",
+    privacyNote: "We use the details you send only to arrange your visit. This form does not collect medical records. For medical emergencies, go to the nearest emergency department.",
+    submit: "Send request",
+    submitting: "Sending…",
+    whatsapp: "Send via WhatsApp",
+    required: "Required",
+    optional: "Optional",
+    referralNote: "Referring doctors: please include your name and the reason for referral in the message.",
+    errors: {
+      name: "Please tell us your full name.",
+      phone: "Please enter a phone number we can reach you on.",
+      phoneInvalid: "Please enter a valid phone number (at least 9 digits).",
+      email: "Please enter a valid email address, or leave it empty.",
+      service: "Please choose the service you need.",
+      date: "Please choose a preferred date.",
+      datePast: "Please choose a date from today onward.",
+      dateSunday: "We are closed on Sundays. Please choose Monday to Saturday.",
+      time: "Please choose a preferred time.",
+      timeRange: "Appointments run from 7:00 AM to 6:00 PM.",
+      consent: "Please agree so we can contact you about your request.",
+      generic: "We could not send your request. Please try again, or call us on 0911 244 505.",
+    },
+    success: {
+      title: "Request received.",
+      text: "Our team will contact you to confirm your appointment. If you need to reach us sooner, call or message us on WhatsApp.",
+      timelineTitle: "What happens next",
+      steps: ["Your request is logged", "Our clinic team reviews it", "We call you to confirm a time"],
+      another: "Send another request",
+    },
+  },
+
+  ctaBand: {
+    eyebrow: "Ready when you are",
+    heading: "Talk to our team about your care",
+    text: "Call, message us on WhatsApp, or request an appointment and we will call you back to confirm a time.",
+    call: "Call 0911 244 505",
+    book: "Request an appointment",
+  },
+
+  hours: {
+    weekdays: "Monday – Saturday",
+    weekdaysTime: "7:00 AM – 6:00 PM",
+    sunday: "Sunday",
+    closed: "Closed",
+    openNow: "Open now",
+    closedNow: "Closed now",
+    today: "Today",
+    note: "Times shown in Addis Ababa time (EAT, UTC+3).",
+  },
+
+  faqs: [
+    { q: "Where is the clinic located?", a: "We are in Addis Ababa, Ethiopia. Use the map on our contact page to find our gate, and the street photograph to recognise the approach." },
+    { q: "What are your opening hours?", a: "We are open Monday to Saturday from 7:00 AM to 6:00 PM. We are closed on Sundays." },
+    { q: "How do I book an appointment?", a: "Call 0911 244 505, message us on WhatsApp, or send a request through the appointment form. Our team will contact you to confirm." },
+    { q: "Which services does the clinic offer?", a: "Renal care and dialysis, internal medicine, laboratory services and ultrasound services. X-ray services are part of our planned expansion." },
+    { q: "Do you provide emergency services?", a: "No. For medical emergencies, please go to the nearest emergency department." },
+    { q: "Can I choose which doctor I see?", a: "Yes. You can request a preferred doctor in the appointment form, and our team will confirm availability." },
+    { q: "Is the website available in Amharic?", a: "Yes. Use the EN | አማርኛ switch in the top bar to read the whole site in Amharic." },
+  ],
+
+  footer: {
+    mission: "Dedicated to improving healthcare in Ethiopia through professional medical services, specialized renal care, and a commitment to the well-being of every patient.",
+    quickTitle: "Quick links",
+    contactTitle: "Contact",
+    hoursTitle: "Opening hours",
+    legalTitle: "Legal",
+    privacy: "Privacy Policy",
+    terms: "Terms of Use",
+    accessibility: "Accessibility",
+    disclaimer: "Medical Disclaimer",
+    socialTitle: "Follow us",
+    socialNote: "Our social channels are being set up. Call or WhatsApp us in the meantime.",
+    operatingUnder: "Operating under AMNTE DDI BUSINESS PLC.",
+    copyright: "© 2026 Amba Dialysis Speciality Clinic, a business of AMNTE DDI BUSINESS PLC.",
+    builtNote: "Addis Ababa, Ethiopia",
+  },
+
+  common: {
+    backToTop: "Back to top",
+    learnMore: "Learn more",
+    allServices: "View all services",
+    allDoctors: "View all doctors",
+    viewGallery: "See the gallery",
+    ourJourney: "Our journey",
+    readMore: "Read more",
+    home: "Home",
+  },
+
+  legal: {
+    privacy: {
+      title: "Privacy Policy",
+      updated: "Last updated: November 2026",
+      sections: [
+        { h: "What this policy covers", p: "This policy explains how Amba Dialysis Speciality Clinic handles the information you share through this website." },
+        { h: "Information you send us", p: "When you send an appointment or referral request, we receive the name, phone number, email address, preferred service, preferred doctor, preferred date and time, and any message you choose to include. We use this information only to arrange and confirm your visit." },
+        { h: "Please do not send medical records", p: "This website is not a medical records system. Please do not send test results, diagnoses, prescriptions or other detailed health information through the form. Bring them with you to your appointment." },
+        { h: "How long we keep it", p: "We keep request details only as long as needed to arrange your visit and to keep a record of the contact. You can ask us to delete your request by calling or emailing us." },
+        { h: "Sharing", p: "We do not sell your information. We share it only with the clinic team who needs it to respond to your request." },
+        { h: "Your language choice", p: "Your English or Amharic preference is stored in your own browser so the site opens in the language you chose. It is not sent to us." },
+        { h: "Contact", p: "Questions about this policy: call 0911 244 505 or email ambadialysisclinic@gmail.com." },
+      ],
+    },
+    terms: {
+      title: "Terms of Use",
+      updated: "Last updated: November 2026",
+      sections: [
+        { h: "Using this website", p: "This website provides general information about Amba Dialysis Speciality Clinic and lets you request an appointment. By using it, you agree to these terms." },
+        { h: "Appointment requests are not confirmations", p: "Sending a request does not reserve a time. Our team will contact you to confirm. If you do not hear from us, please call 0911 244 505." },
+        { h: "No emergency services", p: "This website and this clinic do not provide emergency services. In an emergency, go to the nearest emergency department." },
+        { h: "Accuracy", p: "We keep the information on this site as accurate as we can. Service availability and opening hours may change. Please call to confirm before travelling." },
+        { h: "Content", p: "The text, photographs and logo on this site belong to the clinic and may not be reused without permission." },
+      ],
+    },
+    accessibility: {
+      title: "Accessibility",
+      updated: "Last updated: November 2026",
+      sections: [
+        { h: "Our approach", p: "This website is built to be readable and usable for as many people as possible: clear headings, strong colour contrast, visible keyboard focus, and large tap targets on phones." },
+        { h: "Language", p: "The whole site can be read in English or Amharic using the language switch at the top of every page." },
+        { h: "Motion", p: "Animations are subtle and switch off automatically when your device asks for reduced motion." },
+        { h: "Tell us what is hard to use", p: "If any part of this website is difficult for you, call 0911 244 505 or email ambadialysisclinic@gmail.com and we will help you directly and improve the page." },
+      ],
+    },
+    disclaimer: {
+      title: "Medical Disclaimer",
+      updated: "Last updated: November 2026",
+      sections: [
+        { h: "General information only", p: "The information on this website is general information about our clinic and services. It is not medical advice, diagnosis or treatment, and it does not replace a consultation with a qualified doctor." },
+        { h: "Always seek professional advice", p: "If you have a health concern, speak to a doctor. Never delay seeking medical advice because of something you read here." },
+        { h: "Emergencies", p: "For medical emergencies, go to the nearest emergency department. This clinic does not provide emergency services." },
+        { h: "No doctor-patient relationship", p: "Reading this website or sending an appointment request does not create a doctor-patient relationship. That begins when you are seen at the clinic." },
+      ],
+    },
+  },
+};
+
+export default en;
